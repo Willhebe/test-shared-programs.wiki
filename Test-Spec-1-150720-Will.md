@@ -28,11 +28,13 @@ Successfully completed.
 - It should look like the following:
 ![screenshot project1.exe](https://github.com/Willhebe/test-shared-programs/blob/master/screenshotProject1exe.png)
 - Any issues or differences to screenshot make note between horizontal rules.
+
 ---
 
-Windows defender didnt want to run it. had to press run anyway.
+windows defender didnt want to run it. had to press run anyway.
 Screenshot same. Thats where I got the screenshot from!
 Completed successfully.
+
 ---
 4. type a space and press enter 
 - cursor should move to next line.
